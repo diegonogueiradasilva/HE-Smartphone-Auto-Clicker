@@ -1,0 +1,303 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HE SmartPhone Auto Clicker</string>
+    <string name="accessibility_desc">HE SmartPhone Auto Clicker reproduz os toques e deslizes que você posiciona na tela. Ele não lê o conteúdo da tela, apenas captura capturas de tela para os detectores de imagem que você ativar.</string>
+    <string name="hub_title">Presets</string>
+    <string name="hub_sub">Nenhum autoclicker está em execução. Crie uma nova configuração ou carregue um preset salvo.</string>
+    <string name="create_new">Criar</string>
+    <string name="create_new_sub">Nova configuração em branco</string>
+    <string name="create_new_sub_short">Nova configuração</string>
+    <string name="load_preset">Carregar preset</string>
+    <string name="load_preset_sub">Abrir um preset salvo</string>
+    <string name="load_preset_sub_short">Preset salvo</string>
+    <string name="hub_defaults_title">PARÂMETROS DA APLICAÇÃO</string>
+    <string name="hub_defaults_sub">Padrões para novos pontos e idioma do aplicativo</string>
+    <string name="app_lang_label">Idioma</string>
+    <string name="app_lang_hint">Adicione um arquivo .json em assets/lang para adicionar um idioma.</string>
+    <string name="hub_defaults_values">Pressionar %1$dms · Atraso %2$dms · Deslize %3$dms</string>
+    <string name="save_as_preset">Salvar como preset</string>
+    <string name="update_preset">Atualizar preset</string>
+    <string name="close_session">Fechar</string>
+    <string name="load">Carregar</string>
+    <string name="no_preset">Nenhum preset ainda. Crie uma configuração e salve-a, ou importe um arquivo .hepreset.json.</string>
+    <string name="import_preset">Importar preset</string>
+    <string name="export_preset">Exportar preset</string>
+    <string name="duplicate_preset">Duplicar preset</string>
+    <string name="preset_duplicated">Preset copiado: %1$s</string>
+    <string name="preset_duplicate_fail">Não foi possível duplicar o preset</string>
+    <string name="preset_exported">Preset exportado</string>
+    <string name="preset_export_fail">Falha ao exportar</string>
+    <string name="preset_imported">Preset importado: %1$s</string>
+    <string name="preset_import_fail">Falha ao importar. Arquivo inválido.</string>
+    <string name="preset_untitled">Sessão sem título</string>
+    <string name="preset_named">Preset: %1$s</string>
+    <string name="preset_name_title">Nome do preset</string>
+    <string name="preset_name_hint">Meu preset</string>
+    <string name="preset_saved">Preset salvo</string>
+    <string name="preset_updated">Preset atualizado</string>
+    <string name="preset_loaded">Preset carregado. Edite-o e toque em Atualizar preset.</string>
+    <string name="preset_need_name">Digite um nome para o preset.</string>
+    <string name="preset_max">Máximo de 40 presets.</string>
+    <string name="preset_no_active">Salve como preset primeiro ou carregue um.</string>
+    <string name="session_closed">Sessão fechada. Nenhum autoclicker ativo.</string>
+    <string name="preset_actions">%1$d ações</string>
+    <string name="single_target_mode">Modo de alvo único</string>
+    <string name="multi_target_mode">Modo de alvos múltiplos</string>
+    <string name="others">Outros</string>
+    <string name="settings">Configurações</string>
+    <string name="instructions">Instruções</string>
+    <string name="manage_actions">Gerenciar ações e grupos</string>
+    <string name="groups_hint">O Principal executa ao iniciar. O Aleatório embaralha a cada ciclo. O Sob demanda aguarda uma execução manual.</string>
+    <string name="add_group">Adicionar grupo</string>
+    <string name="blocks_action">Blocos</string>
+    <string name="blocks_title">Blocos</string>
+    <string name="blocks_hint">Toque em Usar para que + / deslizar vão para esse bloco. Alterna entre Sequência / Aleatório / Sob demanda.</string>
+    <string name="add_block">Adicionar bloco</string>
+    <string name="block_use">Usar</string>
+    <string name="block_active">Ativo</string>
+    <string name="block_points_on">LIGADO</string>
+    <string name="block_points_off">DESLIGADO</string>
+    <string name="block_selected">Bloco ativo: %1$s</string>
+    <string name="block_created">Bloco criado</string>
+    <string name="action_block_label">Bloco</string>
+    <string name="action_index_value">Índice %1$d / %2$d</string>
+    <string name="pick_block_title">Mover para o bloco</string>
+    <string name="block_tag_main">Principal</string>
+    <string name="new_group_title">Novo grupo</string>
+    <string name="rename_group_title">Renomear grupo</string>
+    <string name="group_name_hint">Nome do grupo</string>
+    <string name="rename">Renomear</string>
+    <string name="run_block">Executar</string>
+    <string name="group_main_badge">Principal</string>
+    <string name="group_mode_sequence">Sequência</string>
+    <string name="group_mode_random">Aleatório</string>
+    <string name="group_mode_ondemand">Sob demanda</string>
+    <string name="group_meta">%1$d ações · %2$s</string>
+    <string name="group_meta_main">%1$d ações · %2$s · principal</string>
+    <string name="group_max">Máximo de 12 grupos.</string>
+    <string name="group_need_name">Digite um nome para o grupo.</string>
+    <string name="group_deleted">Grupo removido. Ações movidas para o Principal.</string>
+    <string name="group_empty_run">Este grupo não possui ações.</string>
+    <string name="ondemand_title">Blocos sob demanda</string>
+    <string name="ondemand_hint">Toque em um bloco para executá-lo uma vez.</string>
+    <string name="ondemand_empty">Nenhum grupo sob demanda ainda. Defina o modo do grupo para Sob demanda.</string>
+    <string name="ondemand_run">Executar %1$s</string>
+    <string name="preset_groups">%1$d ações · %2$d grupos</string>
+    <string name="move_to_group">Mover para o grupo</string>
+    <string name="common_settings">Configurações comuns</string>
+    <string name="single_settings_sub">Duração do toque e tempo antes do próximo clique</string>
+    <string name="instructions_sub">Como posicionar pontos e iniciar</string>
+    <string name="multi_settings_sub">Duração padrão de toque, atraso e deslize</string>
+    <string name="manage_sub">Editar grupos, modos, cliques e deslizes</string>
+    <string name="common_sub">Ciclos antes de parar e início com atraso</string>
+    <string name="start_delay_sec">Atraso para iniciar (seg)</string>
+    <string name="block_delay_label">Atraso</string>
+    <string name="block_delay_value">%1$d s</string>
+    <string name="start_delay_armed">Inicia em %1$d s. Toque em pausar para cancelar.</string>
+    <string name="start_delay_tick">%1$d…</string>
+    <string name="start_delay_cancelled">Início com atraso cancelado</string>
+    <string name="enable">Ativar</string>
+    <string name="disable">Desativar</string>
+    <string name="save">Salvar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="delete">Excluir</string>
+    <string name="delete_preset_confirm">Tem certeza de que deseja excluir o preset %1$s?</string>
+    <string name="delete_group_confirm">Tem certeza de que deseja excluir o grupo %1$s? As ações serão movidas para o Principal.</string>
+    <string name="play">Iniciar</string>
+    <string name="add_click">Adicionar clique</string>
+    <string name="double_click_check">Duplo clique</string>
+    <string name="pick_gesture_title">Adicionar ação</string>
+    <string name="gesture_click">Clique</string>
+    <string name="gesture_double_click">Duplo clique</string>
+    <string name="gesture_swipe">Deslize</string>
+    <string name="gesture_pinch">Pinça (zoom)</string>
+    <string name="gesture_multi_touch">Multi-toque</string>
+    <string name="gesture_joystick">Joystick</string>
+    <string name="joystick_title">Joystick %1$d</string>
+    <string name="joystick_row">%1$d · Joystick</string>
+    <string name="joy_mode_label">Modo do joystick</string>
+    <string name="joy_mode_random">Direção aleatória</string>
+    <string name="joy_mode_fixed">Direção fixa</string>
+    <string name="joy_mode_sweep">Ângulos de varredura</string>
+    <string name="joy_radius_label">Raio</string>
+    <string name="joy_radius_value">%1$d%% da largura</string>
+    <string name="joy_angle_from">Ângulo inicial (°)</string>
+    <string name="joy_angle_to">Ângulo final (°)</string>
+    <string name="joy_hint">Mova o disco para posicioná-lo. Arraste os 2 seletores da borda para o setor angular. Raio = somente no deslizante.</string>
+    <string name="joy_travel_duration">Deslocamento até a borda</string>
+    <string name="double_title">Duplo %1$d</string>
+    <string name="pinch_title">Pinça %1$d</string>
+    <string name="multi_touch_title">Multi %1$d</string>
+    <string name="double_row">%1$d · Duplo clique</string>
+    <string name="pinch_row">%1$d · Pinça</string>
+    <string name="multi_row">%1$d · Multi-toque</string>
+    <string name="pinch_duration">Duração da pinça</string>
+    <string name="pinch_mode_label">Modo de pinça</string>
+    <string name="pinch_mode_in">Ampliar (aproximar)</string>
+    <string name="pinch_mode_out">Reduzir (afastar)</string>
+    <string name="add_swipe">Adicionar deslize</string>
+    <string name="swipe_action">Deslize</string>
+    <string name="settings_action">Configurações</string>
+    <string name="close_action">Fechar</string>
+    <string name="remove_action">Remover</string>
+    <string name="move_bar">Mover barra</string>
+    <string name="overlay_ready">Barra pronta. Use + para um toque, seta para um deslize.</string>
+    <string name="removed_action">Ponto removido</string>
+    <string name="save_preset_menu">Salvar como preset</string>
+    <string name="close_bar_menu">Fechar barra</string>
+    <string name="preset_panel_title">Preset</string>
+    <string name="preset_hint_new">Salvar esta configuração como um novo preset.</string>
+    <string name="preset_hint_update">Renomear ou atualizar o preset atual.</string>
+    <string name="load_preset_action">Carregar preset</string>
+    <string name="up">Para cima</string>
+    <string name="down">Para baixo</string>
+    <string name="edit">Editar</string>
+    <string name="press_duration">Duração do toque</string>
+    <string name="delay_before_next">Tempo até o próximo</string>
+    <string name="pause_all_action_on">Pausar todos os blocos durante esta ação: ligado</string>
+    <string name="pause_all_action_off">Pausar todos os blocos durante esta ação: desligado</string>
+    <string name="pause_all_delay_on">Pausar todos os blocos durante o temporizador: ligado</string>
+    <string name="pause_all_delay_off">Pausar todos os blocos durante o temporizador: desligado</string>
+    <string name="long_timer_action">Temporizador %1$s #%2$d  %3$s</string>
+    <string name="long_timer_block">Temporizador %1$s  %2$s</string>
+    <string name="long_timer_start">Iniciar temporizador  %1$s</string>
+    <string name="swipe_duration">Duração do deslize</string>
+    <string name="swipe_hold_duration">Manter ao final</string>
+    <string name="time_unit_ms">ms</string>
+    <string name="time_unit_sec">seg</string>
+    <string name="time_unit_min">min</string>
+    <string name="time_unit_hour">h</string>
+    <string name="start_delay_label">Atraso para iniciar</string>
+    <string name="cycles_before_stop">Ciclos antes de parar</string>
+    <string name="default_press">Duração padrão do toque</string>
+    <string name="default_delay">Tempo padrão até o próximo</string>
+    <string name="default_swipe">Duração padrão do deslize</string>
+    <string name="single_title">Configurações de alvo único</string>
+    <string name="multi_title">Parâmetros da aplicação</string>
+    <string name="common_title">Configurações comuns</string>
+    <string name="hint_single">O ponto permanece pressionado pelo primeiro valor, depois o autoclicker aguarda antes do próximo toque.</string>
+    <string name="hint_multi">Estes valores são usados quando você adiciona um novo clique ou deslize.</string>
+    <string name="hint_common">0 ciclos = executa até pausar. O atraso para iniciar aguarda antes da primeira ação (0 = imediato).</string>
+    <string name="target_title">Alvo %1$d</string>
+    <string name="swipe_title">Deslize %1$d</string>
+    <string name="click_row">%1$d · Clique</string>
+    <string name="swipe_row">%1$d · Deslize</string>
+    <string name="click_detail">Toque %1$d ms · aguardar %2$d ms</string>
+    <string name="swipe_detail">Mover %1$d ms · aguardar %2$d ms</string>
+    <string name="no_action">Nenhuma ação ainda. Use + para um toque e a seta laranja para um deslize.</string>
+    <string name="need_overlay">Permita a exibição sobre outros aplicativos, depois volte e toque em ATIVAR.</string>
+    <string name="need_accessibility">Ative o HE SmartPhone Auto Clicker na acessibilidade e volte.</string>
+    <string name="banner_both">Permita a sobreposição e ative o serviço de acessibilidade. Toque aqui.</string>
+    <string name="banner_overlay">Permita a exibição sobre outros aplicativos. Toque aqui.</string>
+    <string name="banner_a11y">Ative o serviço de acessibilidade HE SmartPhone Auto Clicker. Toque aqui.</string>
+    <string name="single_on">O modo de alvo único está ativo. Arraste o ponto dourado e pressione iniciar.</string>
+    <string name="multi_on">O modo de alvos múltiplos está ativo. Use + para toque e a seta para deslize.</string>
+    <string name="single_one_point">O modo de alvo único mantém um ponto. Arraste o círculo dourado.</string>
+    <string name="swipe_needs_multi">O deslize está disponível no modo de alvos múltiplos.</string>
+    <string name="pause_first">Pause o autoclicker primeiro.</string>
+    <string name="add_target_first">Adicione um alvo primeiro.</string>
+    <string name="max_actions">Máximo de 40 ações.</string>
+    <string name="saved_multi">Salvo para o modo de alvos múltiplos.</string>
+    <string name="editor_failed">Abra Gerenciar todas as ações para editar este alvo.</string>
+    <string name="instructions_body"><![CDATA[Como usar o HE SmartPhone Auto Clicker
+
+1. Crie uma nova configuração ou carregue um preset. Nenhum clique é executado até você ativar um modo.
+2. Permita a exibição sobre outros aplicativos.
+3. Ative o serviço de acessibilidade chamado HE SmartPhone Auto Clicker.
+4. Toque em ATIVAR em um dos modos. Uma barra escura aparecerá à esquerda.
+
+Presets
+Salvar como preset armazena a configuração atual.
+Se você carregou um preset, edite-o e toque em Atualizar preset.
+Fechar retorna à tela inicial e para o autoclicker.
+
+Modo de alvo único
+Um ponto dourado. Arraste-o para onde deseja o toque.
+Toque no ponto para definir a duração da pressão e o tempo antes do próximo toque.
+Pressione iniciar. Pressione o mesmo botão para pausar.
+
+Modo de alvos múltiplos
+Pressione + para adicionar um ponto de toque.
+Pressione a seta laranja para adicionar um deslize. Dois pontos aparecerão. A linha permanece abaixo dos pontos.
+Toque em um ponto para definir a duração da pressão, ou a duração do deslize, e o tempo antes da próxima ação.
+Em Gerenciar ações, você pode dividir alvos em grupos.
+Grupos Principal / Sequência são executados ao iniciar, em ordem.
+Grupos Aleatórios são embaralhados a cada ciclo.
+Grupos Sob demanda aguardam uma Execução manual no menu Gerenciar ou no painel de engrenagem.
+Pressione iniciar. Os grupos automáticos são executados e recomeçam.
+Arraste o ícone de mover na parte inferior da barra para posicioná-la onde desejar.
+
+Outros
+Configurações comuns define quantos ciclos são executados antes de parar. 0 significa que continua até você pausar.
+
+O X fecha a barra e desativa o modo.]]></string>
+    <string name="vision_title">Detectores de imagem</string>
+    <string name="vision_hint">Identifique um elemento na tela, aguarde um temporizador e execute um bloco.</string>
+    <string name="vision_add">+ Adicionar detector</string>
+    <string name="vision_add_text">+ Texto</string>
+    <string name="vision_text_name">Texto do banner %1$d</string>
+    <string name="vision_text_label">Texto a procurar</string>
+    <string name="vision_text_hint">Uma frase por linha</string>
+    <string name="vision_text_help">Uma linha é suficiente. O Remote Play não possui árvore de texto, nós lemos os pixels.</string>
+    <string name="vision_text_need">Escreva pelo menos uma frase</string>
+    <string name="vision_text_zone_hint">Caixa ao redor do banner. Menor é mais rápido.</string>
+    <string name="vision_text_threshold">Correspondência de texto: %1$d%%</string>
+    <string name="vision_text_found">Ok %1$d%% : %2$s</string>
+    <string name="vision_text_low">%1$d%% (necessário %2$d%%) : %3$s</string>
+    <string name="vision_text_empty">Nenhum texto lido nesta zona</string>
+    <string name="vision_close">Fechar</string>
+    <string name="vision_empty">Nenhum detector ainda. Adicione um para começar.</string>
+    <string name="vision_max">Máximo de 12 detectores.</string>
+    <string name="vision_on">LIGADO</string>
+    <string name="vision_off">DESLIGADO</string>
+    <string name="vision_edit">Editar</string>
+    <string name="vision_deleted">Detector excluído</string>
+    <string name="vision_saved">Detector salvo</string>
+    <string name="vision_save_failed">Não foi possível salvar a imagem</string>
+    <string name="vision_tpl_missing">Imagem do detector ausente</string>
+    <string name="vision_row_meta">Temporizador %1$s | %2$s | %3$s</string>
+    <string name="vision_instant">nenhum</string>
+    <string name="vision_block_none">nenhum bloco</string>
+    <string name="vision_pause_none_short">o restante continua rodando</string>
+    <string name="vision_pause_all_short">pausar tudo</string>
+    <string name="vision_pause_action_short">pausar durante a ação</string>
+    <string name="vision_pause_none">O restante continua executando</string>
+    <string name="vision_pause_all">Pausar o restante: temporizador + ação</string>
+    <string name="vision_pause_action">Pausar o restante: apenas durante a ação</string>
+    <string name="vision_capture_hint">Arraste uma caixa ao redor do que deseja detectar. Mova os cantos para ajustar.</string>
+    <string name="vision_confirm">Confirmar</string>
+    <string name="vision_too_small">Caixa muito pequena (mín. 20 px)</string>
+    <string name="vision_too_flat">Muito uniforme, escolha uma área com mais detalhes</string>
+    <string name="vision_capture_failed">Falha na captura de tela (código %1$d)</string>
+    <string name="vision_black_screen">A tela está preta: app protegido (Remote Play?). A detecção não consegue visualizá-lo.</string>
+    <string name="vision_need_android11">A detecção de imagem requer o Android 11 ou superior</string>
+    <string name="vision_fired">%1$s detectado</string>
+    <string name="vision_fired_timer">%1$s detectado, ação em %2$s</string>
+    <string name="vision_edit_title">Detector</string>
+    <string name="vision_name_label">Nome</string>
+    <string name="vision_name_default">Detector %1$d</string>
+    <string name="vision_zone_label">Zona de busca</string>
+    <string name="vision_zone_near">Ao redor</string>
+    <string name="vision_zone_screen">Tela inteira</string>
+    <string name="vision_zone_pick">Desenhar zona</string>
+    <string name="vision_zone_all_txt">Procura em toda a tela (mais lento)</string>
+    <string name="vision_zone_summary">Apenas x %1$d-%2$d%%, y %3$d-%4$d%%. Nada fora.</string>
+    <string name="vision_zone_hint">Desenhe uma caixa justa ao redor do ícone. Apenas essa caixa será monitorada.</string>
+    <string name="vision_threshold_label">Correspondência necessária: %1$d%%</string>
+    <string name="vision_ai_hint">Chave Gemini gratuita, vazio = apenas foto</string>
+    <string name="vision_add_view">Adicionar uma visualização (%1$d)</string>
+    <string name="vision_view_added">Visualização adicionada (%1$d)</string>
+    <string name="vision_test">Testar agora</string>
+    <string name="vision_test_running">Testando...</string>
+    <string name="vision_test_found">Encontrado: %1$d%% em %2$d,%3$d</string>
+    <string name="vision_test_low">Melhor correspondência %1$d%% em %2$d,%3$d (necessário %4$d%%)</string>
+    <string name="vision_test_not_found">Nada encontrado nesta zona</string>
+    <string name="vision_test_black">A tela está preta: app protegido, não é possível ler</string>
+    <string name="vision_test_fail">Falha na captura (código %1$d)</string>
+    <string name="vision_timer_label">Temporizador antes da ação</string>
+    <string name="vision_pause_label">Restante do autoclicker</string>
+    <string name="vision_block_label">Bloco a executar</string>
+    <string name="vision_no_block">Crie um bloco sob demanda primeiro</string>
+    <string name="vision_repeat_label">Acionar novamente a cada (0 = uma vez por aparição)</string>
+    <string name="vision_status_secure">Remote Play protegido: captura preta</string>
+</resources>
