@@ -26,9 +26,10 @@ object I18n {
 
     fun init(app: Context) {
         appRef = WeakReference(app.applicationContext)
-        selected = app.applicationContext.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
-            .getString(KEY_CODE, FALLBACK) ?: FALLBACK
+        val saved = app.applicationContext.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
+            .getString(KEY_CODE, null)
         reloadPacks(app.applicationContext)
+        selected = saved ?: Locale.getDefault().language.takeIf { packs.containsKey(it) } ?: FALLBACK
         if (!packs.containsKey(selected)) selected = FALLBACK
         ready = true
     }
